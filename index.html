@@ -4,102 +4,141 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Redaction+70:ital,wght@0,400;0,700;1,400&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
+    <title>Nihal's Portfolio</title>
+    <link rel="stylesheet" href="core.css">
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
 </head>
 
 <body>
     <nav>
-        <div class="nav" style="display: flex; justify-content: space-between; align-items: center;">
-            <div class="name">Aahan Patel</div>
-            <div class="links">
-                <ul class="ul">
-                    <li><a href="#about" style="text-decoration: none; color: inherit;">About</a></li>
-                    <li><a href="#projects" style="text-decoration: none; color: inherit;">Projects</a></li>
-                    <li><a href="#contact" style="text-decoration: none; color: inherit;">Contact</a></li>
-                </ul>
-            </div>
+        <h1>Nihal's Portfolio</h1>
+        <div class="links">
+            <a href="/">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
         </div>
     </nav>
 
-    <section class="intro mainall">
-        <center>
-            <div class="name1">Aahan Patel</div>
-            <span id="element"></span>
-            <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
-            <script>
-                var typed = new Typed('#element', {
-                    strings: ['Full-Stack Developer', 'Python Enthusiast', 'Open Source Contributor', 'Tech Blogger', 'React Developer'],
-                    typeSpeed: 50,
+    <section class="landing" data-nav-color="#501e00">
+        <p>Nihal TP</p>
+        <span class="typed-element"></span>
+        <script>
+            {
+                const target = document.currentScript.closest('section').querySelector('.typed-element');
+                new Typed(target, {
+                    strings: ['Developer', 'Student', 'DIY', 'Frontend & UI'],
+                    typeSpeed: 75,
                     loop: true,
+                    showCursor: false,
                 });
-            </script>
-        </center>
+            }
+        </script>
     </section>
 
+    <section class="about" id="about" data-nav-color="#86198f">
+        <p class="title">About Me</p>
+        <p class="intro">
+            Hi, I'm Nihal (Nexn)—a 17-year-old high-school Humanities student from India and a self-taught front-end
+            developer who enjoys UI design and DIY electronics.
+        </p>
 
-    <section class="about mainall" id="about">
-        <center>
-            <div class="name2">About Me</div>
-            <p class="about-text">Hi, I'm Akshay. I build full-stack web applications that bridge server-side
-                reliability with dynamic user
-                interfaces.</p><br><br>
+        <div class="about-grid">
+            <div class="about-card">
+                <h2>Background &amp; Studies</h2>
+                <p>
+                    I build mostly small, focused projects with an emphasis on user interfaces, while studying
+                    Sociology, Economics, History, and Languages in school and learning Python and Go in my free time.
+                </p>
+            </div>
 
-            <center class="name2">Background & Experience</center><br><br>
-            <p class="about-text">I specialize in building end-to-end applications using Python, Django, DRF, and React.
-                I focus on creating APIs
-                that are fast and reliable, paired with React frontends that are fast and intuitive to navigate.
-                <br><br>
-
-                Engineering Mindset <br><br>
-
-                I believe web applications should be effortless to use and maintainable under the hood. From database
-                design to
-                frontend state management, I focus on clean architecture, security, and scalability. <br><br>
-
-                Core Technologies</p><br><br>
-
-            <span id="element2"></span>
-            <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
-            <script>
-                var typed = new Typed('#element2', {
-                    strings: ['Python', 'Django REST Framework', 'Django', 'React', 'JavaScript', 'Git'],
-                    typeSpeed: 50,
-                    loop: true,
-                });
-            </script>
-        </center>
-    </section>
-    <section class="projects mainall" id="projects">
-        <div class="project-container">
-            <div class="boss">
-                <div class="one com"><h1 class="project-title">TransitOPS</h1><br><br>
-                    <p class="about-project">Logistics management tool built for the Odoo Hackathon using Python, Streamlit, and SQL. <br><br><h3 class="about-project demo">Demo not available.
-                    </h3></p>
-                </div>
-                <div class="two com"><h1 class="project-title">HacerOS</h1><br><br>
-                    <p class="about-project">Interactive web-based terminal built with Vanilla JS, HTML, and CSS.<br><br><br><h3 class="about-project demo">Demo not available.
-                    </h3></p></div>
-                <div class="three com"><h1 class="project-title">StandTall</h1><br><br>
-                    <p class="about-project">A very useful desktop break reminder utility written in Python for your computer to improve daily health.<br><br><h3 class="about-project demo">Demo not available.
-                    </h3></p></div></div>
+            <div class="about-card">
+                <h2>Interests &amp; Notes</h2>
+                <p>
+                    Outside coding, I'm into Linux, DIY electronics, gaming, history, film/music, and weird rabbit holes
+                    like paranormal topics and conspiracy theories. My old GitHub account was suspended, so I'm moving
+                    projects over to GitLab.
+                </p>
             </div>
         </div>
+
+        <div class="tech-stack">
+            <span>Core Stack:</span>
+            <span class="typed-element"></span>
+        </div>
+
+        <script>
+            {
+                const target = document.currentScript.closest('section').querySelector('.typed-element');
+                new Typed(target, {
+                    strings: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React', 'Python', 'Go'],
+                    typeSpeed: 50,
+                    loop: true,
+                    showCursor: false,
+                });
+            }
+        </script>
     </section>
-    <section class="about mainall" id="contact">
-        <center>
-            <div class="name2">Contact Me</div><br><br>
-            <p class="about-text">Feel free to reach out to me via email or connect with me on LinkedIn.</p><br><br>
-            <p class="about-text">Email: <a href="mailto:aahanpatel.work@gmail.com">aahanpatel.work@gmail.com</a></p><br>
-            <p class="about-text">GitHub: <a href="https://github.com/AahanPatel2312" target="_blank">View my GitHub profile</a></p><br><br><br>
-            This website is remake by Aahan Patel, India
-        </center>
+
+    <section class="projects" id="projects" data-nav-color="#1b7a43">
+        <div class="container">
+            <div>
+                <h1>NexOS</h1>
+                <p>
+                    An OS in the web, works in the browser.
+                    <br>
+                    <a href="https://nexos1-alpha.vercel.app/" target="_blank">Visit Site</a>
+                </p>
+            </div>
+            <div>
+                <h1>Keycraft</h1>
+                <p>
+                    A local password generator.
+                    <br>
+                    <a href="https://gitlab.com/NexnBased/keycraft" target="_blank">Repository</a>
+                </p>
+            </div>
+            <div>
+                <h1>Prism Bot</h1>
+                <p>
+                    A tiny Slack bot.
+                    <br>
+                    <a href="https://git.hackclub.app/NexnBased/PrismBot" target="_blank">Repository</a>
+                </p>
+            </div>
+        </div>
+        <a href="https://gitlab.com/users/NexnBased/projects" target="_blank" class="viewall">View All</a>
     </section>
+
+    <section class="contact" id="contact" data-nav-color="#4d4dff">
+        <p class="title">Contact</p>
+        <p class="desc">Feel free to reach out to me</p>
+        <div class="out">
+            <a href="https://gitlab.com/NexnBased" target="_blank">GitLab</a>
+            <a href="https://www.reddit.com/user/nexnthegoat/" target="_blank">Reddit</a>
+            <a href="https://discord.com/users/848516980637696040" target="_blank">Discord</a>
+            <a href="mailto:nexn1000@proton.me">Proton Mail</a>
+        </div>
+    </section>
+
+    <script>
+        const nav = document.querySelector('nav');
+        const sections = document.querySelectorAll('section[data-nav-color]');
+
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        const nextColor = entry.target.getAttribute('data-nav-color');
+                        nav.style.setProperty('--nav-color', nextColor);
+                    }
+                });
+            },
+            { rootMargin: '-10% 0px -80% 0px', threshold: 0 }
+        );
+
+        sections.forEach((section) => observer.observe(section));
+    </script>
 </body>
 
 </html>

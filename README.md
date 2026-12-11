@@ -1,15 +1,16 @@
-# portfolio
-**this project is remake of akshaykpillai369 "Portfolio" project I just convert it in my project my portfolio by improving the css and js 
+# Nihal's Personal Site
 
-this project is for cont.d hackclub program 
+This is my third or fourth portfolio website project
+This one is a remake of [Aahan Patel's Portfolio](https://github.com/AahanPatel2312/portfolio)
 
-I use html css and typed.js 
+## The changes I have made are
 
-typed.js is a open source github repo for animation link (https://github.com/mattboldt/typed.js/)
+- Simplified the code, both HTML and CSS
+- Removed unnecessary codes
+- Added better colours for each sections
+- Added animations
+- And more!
 
-Its work on section so when you click on one section it open that section and I use typed.js which is open source 
-its a portfolio means a personal website
+## Visit my page
 
-try website hosted by GitHub
-
-https://aahanpatel2312.github.io/portfolio/
+[Click me](https://nexnbased.github.io/PersonalSite-2/)
