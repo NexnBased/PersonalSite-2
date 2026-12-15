@@ -10,6 +10,7 @@
 </head>
 
 <body>
+    <div class="custom-cursor"></div>
     <nav>
         <h1>Nihal's Portfolio</h1>
         <div class="links">
@@ -114,6 +115,7 @@
         <p class="title">Contact</p>
         <p class="desc">Feel free to reach out to me</p>
         <div class="out">
+            <a href="https://github.com/NexnBased" target="_blank">GitLab</a>
             <a href="https://gitlab.com/NexnBased" target="_blank">GitLab</a>
             <a href="https://www.reddit.com/user/nexnthegoat/" target="_blank">Reddit</a>
             <a href="https://discord.com/users/848516980637696040" target="_blank">Discord</a>
@@ -138,6 +140,16 @@
         );
 
         sections.forEach((section) => observer.observe(section));
+    </script>
+    <script>
+        var cursorinner = document.querySelector('.custom-cursor');
+
+        document.addEventListener('mousemove', function (e) {
+            var x = e.clientX;
+            var y = e.clientY;
+            cursorinner.style.left = x + 'px';
+            cursorinner.style.top = y + 'px';
+        });
     </script>
 </body>
 

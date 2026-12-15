@@ -1,22 +1,35 @@
-@import url('https://fonts.googleapis.com/css2?family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
 @import url('./css/navbar.css');
 @import url('./css/section.css');
 
 * {
   margin: 0;
   padding: 0;
+  cursor: none;
   box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
   scroll-snap-type: y mandatory;
+  user-select: none;
 }
 
 body {
   width: 100%;
-  font-family: "Tiny5 Duo", monospace, sans-serif;
+  font-family: "JetBrains Mono", monospace, sans-serif;
   font-optical-sizing: auto;
   font-weight: 700;
   font-style: normal;
+}
+
+div.custom-cursor {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  opacity: .3;
+  position: fixed;
+  pointer-events: none;
+  transition: width .3s, height .3s, opacity .3s;
+  background: orange;
 }
