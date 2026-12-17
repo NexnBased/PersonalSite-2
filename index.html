@@ -10,7 +10,8 @@
 </head>
 
 <body>
-    <div class="custom-cursor"></div>
+    <div class="cursor-dot"></div>
+
     <nav>
         <h1>Nihal's Portfolio</h1>
         <div class="links">
@@ -123,34 +124,8 @@
         </div>
     </section>
 
-    <script>
-        const nav = document.querySelector('nav');
-        const sections = document.querySelectorAll('section[data-nav-color]');
-
-        const observer = new IntersectionObserver(
-            (entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        const nextColor = entry.target.getAttribute('data-nav-color');
-                        nav.style.setProperty('--nav-color', nextColor);
-                    }
-                });
-            },
-            { rootMargin: '-10% 0px -80% 0px', threshold: 0 }
-        );
-
-        sections.forEach((section) => observer.observe(section));
-    </script>
-    <script>
-        var cursorinner = document.querySelector('.custom-cursor');
-
-        document.addEventListener('mousemove', function (e) {
-            var x = e.clientX;
-            var y = e.clientY;
-            cursorinner.style.left = x + 'px';
-            cursorinner.style.top = y + 'px';
-        });
-    </script>
+    <script src="./js/animation.js"></script>
+    <script src="./js/cursor.js"></script>
 </body>
 
 </html>

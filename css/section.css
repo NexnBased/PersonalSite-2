@@ -1,4 +1,6 @@
 section {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
   width: 100%;
   display: flex;
   font-size: 2rem;
@@ -6,13 +8,16 @@ section {
   align-items: center;
   flex-direction: column;
   justify-content: center;
-  scroll-snap-align: start;
-  scroll-snap-stop: normal;
+  position: sticky;
+  top: 0;
+  isolation: isolate;
+  box-shadow: rgb(38, 57, 77) 0px -20px 30px -10px;
 }
 
 section.contact {
   color: #4d4dff;
   background-color: #c5c5fd;
+  z-index: 4;
 }
 
 section.contact>p.title {
@@ -41,8 +46,8 @@ section.contact>div.out>a:hover {
 
 section.landing {
   background-color: beige;
-  height: 90vh;
-  width: 100%;
+  min-height: 100vh;
+  height: auto;
 }
 
 section.landing>p {
@@ -60,6 +65,7 @@ section.landing>span.typed-element {
 
 section.projects {
   background-color: #c7f0d8;
+  z-index: 3;
 }
 
 section.projects>div.container {
@@ -118,6 +124,7 @@ section.about {
   background-color: #f5d0fe;
   padding: 60px 24px;
   box-sizing: border-box;
+  z-index: 2;
 }
 
 section.about>p.title {
